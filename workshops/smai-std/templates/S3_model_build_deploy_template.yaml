@@ -324,7 +324,7 @@ Resources:
         Image: 'aws/codebuild/amazonlinux2-x86_64-standard:5.0'
       Source:
         Type: S3
-        Location: sagemaker-servicecatalog-seedcode-us-east-1/bootstrap/GitRepositorySeedCodeCheckinCodeBuildProject-v1.1.zip
+        Location: !Sub sagemaker-servicecatalog-seedcode-${AWS::Region}/bootstrap/GitRepositorySeedCodeCheckinCodeBuildProject-v1.1.zip
         BuildSpec: buildspec.yml
       TimeoutInMinutes: 14
 
